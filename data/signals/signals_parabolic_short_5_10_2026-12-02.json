@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "setup": "parabolic_short_5_10",
+ "as_of": "2026-12-02",
+ "generated_at": "2026-12-03T08:13:56Z",
+ "generator_sha": "4c94cc6",
+ "status": "ok",
+ "reason": null,
+ "signals": [
+  {
+   "ticker": "EZGO",
+   "side": "short",
+   "entry_type": "MOC",
+   "ref_price": 5.32,
+   "entry_model": 5.304,
+   "stop_level": 6.8952,
+   "risk_pct": 0.25,
+   "cover": "MOC_D+3",
+   "valid_for": "2026-12-02",
+   "meta": {
+    "gap_pct": 135.5,
+    "dollar_vol": 607515466
+   }
+  }
+ ],
+ "checksum_sha256": "e3258220a6d2cd519baed36e84252ff1e1325fd08f5314d06c044a92413d199f"
+}
