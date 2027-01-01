@@ -2,10 +2,26 @@
  "schema_version": 1,
  "setup": "parabolic_short_5_10",
  "as_of": "2026-12-31",
- "generated_at": "2026-12-31T14:53:37Z",
+ "generated_at": "2027-01-01T15:21:52Z",
  "generator_sha": "6c9f158",
- "status": "no_signals",
+ "status": "ok",
  "reason": null,
- "signals": [],
- "checksum_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ "signals": [
+  {
+   "ticker": "WNW",
+   "side": "short",
+   "entry_type": "MOC",
+   "ref_price": 5.25,
+   "entry_model": 5.2343,
+   "stop_level": 6.8046,
+   "risk_pct": 0.25,
+   "cover": "MOC_D+3",
+   "valid_for": "2026-12-31",
+   "meta": {
+    "gap_pct": 73.5,
+    "dollar_vol": 449381937
+   }
+  }
+ ],
+ "checksum_sha256": "02efa1ec6fa9a3c594a662e348c8d14554364a0aa51e8400edf668cf9ad936cf"
 }
